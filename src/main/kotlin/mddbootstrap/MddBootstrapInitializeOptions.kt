@@ -1,0 +1,12 @@
+package org.bread_experts_group.mddbootstrap
+
+import org.bread_experts_group.bread_systems_library.ffm.c.types.int
+
+typealias MddBootstrapInitializeOptions = int
+
+const val MddBootstrapInitializeOptions_None = 0
+const val MddBootstrapInitializeOptions_OnError_DebugBreak  = 0x0001
+const val MddBootstrapInitializeOptions_OnError_DebugBreak_IfDebuggerAttached = 0x0002
+const val MddBootstrapInitializeOptions_OnError_FailFast = 0x0004
+const val MddBootstrapInitializeOptions_OnNoMatch_ShowUI = 0x0008
+const val MddBootstrapInitializeOptions_OnPackageIdentity_NOOP = 0x0010
